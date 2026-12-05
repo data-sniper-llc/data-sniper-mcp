@@ -1,0 +1,20 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - dataSniperToken
+    properties:
+      dataSniperToken:
+        type: string
+        title: Data Sniper MCP Token
+        description: Your personal MCP token from https://app.data-sniper.com
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "data-sniper-mcp"],
+      env: {
+        DATA_SNIPER_TOKEN: config.dataSniperToken
+      }
+    })
+

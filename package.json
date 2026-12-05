@@ -1,0 +1,36 @@
+{
+  "name": "data-sniper-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server connector for Data Sniper & Maps Scraper Pro — scrape leads from Google, Apple, Bing, and Yandex Maps directly from Claude, Cursor, ChatGPT, and n8n.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "data-sniper-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "google-maps-scraper",
+    "maps-scraper-pro",
+    "data-sniper",
+    "lead-generation",
+    "web-scraping"
+  ],
+  "author": "Data Sniper LLC <support@data-sniper.com>",
+  "license": "MIT",
+  "homepage": "https://data-sniper.com/ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/data-sniper-llc/data-sniper-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/data-sniper-llc/data-sniper-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

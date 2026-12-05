@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.data-sniper/maps-scraper-pro",
+  "description": "Model Context Protocol (MCP) server for Data Sniper & Maps Scraper Pro: scrape leads, emails, phones, and social links from Google, Apple, Bing, and Yandex Maps.",
+  "repository": {
+    "url": "https://github.com/data-sniper-llc/data-sniper-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "sse",
+      "url": "https://app.data-sniper.com/api/v2/mcp/{token}"
+    }
+  ]
+}
+
